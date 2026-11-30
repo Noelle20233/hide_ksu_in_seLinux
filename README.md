@@ -1,0 +1,2 @@
+# hide_ksu_in_seLinux
+hide_ksu_in_seLinux
